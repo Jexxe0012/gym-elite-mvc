@@ -10,13 +10,7 @@ El proyecto partió de la plantilla `GYMELITEGiTHub`. La versión de la etapa 4 
 
 [Abrir GYM ELITE](https://gymelite-udb-demo-2026-hbdbg7bjckgnhkea.westus3-01.azurewebsites.net/)
 
-| Campo | Valor |
-| --- | --- |
-| Correo | `admin@gymelite-udb-demo.example` |
-| Contraseña | Ge9!DC730003FF9D4F877A275CCEE5F055529F67BBF6AA7097EA |
-| Rol | Administrador |
-
-Esta cuenta corresponde a la aplicación publicada en Azure. El menú **Usuarios** permite crear accesos de Recepción e Inventario.
+Las credenciales de acceso a la demo no se publican en este repositorio. Se entregan al docente por un canal privado. Desde la cuenta de administrador, el menú **Usuarios** permite crear accesos de Recepción e Inventario.
 
 La versión publicada corresponde al commit `888a170`. Se verificó que abre el formulario de inicio de sesión y que [el endpoint de estado](https://gymelite-udb-demo-2026-hbdbg7bjckgnhkea.westus3-01.azurewebsites.net/health) confirma la conexión con `GymEliteDb`.
 
